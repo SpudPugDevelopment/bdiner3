@@ -5,7 +5,7 @@ export default function Hero() {
     <section className="relative bg-gradient-to-r from-primary/10 to-accent py-12 sm:py-16 md:py-20 checkerboard">
       <div className="container mx-auto px-4 text-center">
         <div className="max-w-4xl mx-auto">
-            <h1 className='text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-bold text-primary mb-4 sm:mb-6 retro-text font-limelight'>
+            <h1 className='text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-bold text-primary mb-4 sm:mb-6 retro-text font-limelight whitespace-nowrap'>
               BROOKDALE DINER
             </h1>
             <p className="text-xl sm:text-2xl md:text-3xl font-semibold mb-4 text-secondary font-limelight">
