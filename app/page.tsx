@@ -6,7 +6,7 @@ import Footer from "@/components/Footer"
 
 export default function DinerHomepage() {
   return (
-    <div className="min-h-screen bg-background border-8 border-black m-4">
+    <div className="min-h-screen bg-background">
       <Header />
       <Hero />
       <Featured />
