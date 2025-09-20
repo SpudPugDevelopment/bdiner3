@@ -69,7 +69,7 @@ export default function Footer() {
         </div>
         <div className="border-t border-primary/30 mt-8 pt-8 text-center">
           <p>&copy; 2025 Brookdale Diner. All rights reserved.</p>
-          <p>❤️ and ☕️ by SpudPug Development.</p>
+          {/* <p>❤️ and ☕️ by SpudPug Development.</p>
           <p className='text-xs'>
             Created by{' '}
             <a
@@ -80,7 +80,7 @@ export default function Footer() {
             >
             SpudPug Development
             </a>
-          </p>
+          </p> */}
         </div>
       </div>
     </footer>
