@@ -23,7 +23,11 @@ const limelight = Limelight({
 export const metadata: Metadata = {
   title: "Brookdale Diner - A Slice of Americana",
   description: "Step back in time at The Brookdale Diner, a brand-new retro 1950s-style diner located at the historic Brookdale Lodge. Enjoy classic diner cuisine in our vintage red, white, and black interior.",
-  viewport: "width=device-width, initial-scale=1",
+};
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
